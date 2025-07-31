@@ -3,4 +3,5 @@
 
 
 ## Priority
-<img width="1195" height="1065" alt="image" src="https://github.com/user-attachments/assets/135e0023-293a-4b0a-9347-42f226aa8fba" />
+<img width="532" alt="image" src="https://github.com/user-attachments/assets/68737c03-6b47-44ca-b12d-672730b669f4" />
+
