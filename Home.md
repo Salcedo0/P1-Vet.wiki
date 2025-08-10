@@ -1,5 +1,6 @@
 ## Vision Board
-<img width="2086" alt="image" src="https://github.com/user-attachments/assets/4c259f74-43d0-4567-addc-91ca8df90265" />
+<img width="1290" height="621" alt="image" src="https://github.com/user-attachments/assets/d408929b-e10c-4a58-9132-36317e425b94" />
+
 
 
 ## Priority
