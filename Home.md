@@ -1,5 +1,5 @@
 ## Vision Board
-<img width="1290" height="621" alt="image" src="https://github.com/user-attachments/assets/d408929b-e10c-4a58-9132-36317e425b94" />
+<img width="948" height="438" alt="Anotación 2025-08-10 215234" src="https://github.com/user-attachments/assets/ff49ebd6-364f-4f3b-9864-bca63cc96f92" />
 
 
 
