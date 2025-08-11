@@ -1,8 +1,8 @@
-¿Alguna vez tu mascota ha necesitado atención urgente y no sabías a qué veterinario acudir?"
-Somos Alejandro Sepúlveda, Juan Salcedo, Mateo Cadavid y Emilton, y hemos creado VetConnect, una aplicación que conecta a dueños de mascotas con veterinarios cercanos de forma rápida y confiable.
+Has your pet ever needed urgent care and you didn't know which veterinarian to go to?
+We are Alejandro Sepúlveda, Juan Salcedo, Mateo Cadavid, and Emilton, and we created VetConnect, an app that connects pet owners with nearby veterinarians quickly and reliably.
 
-Hoy en día, encontrar un veterinario disponible, con precios claros y buenas referencias, es un proceso lento y estresante, especialmente en emergencias.
+Nowadays, finding an available veterinarian with clear prices and good references is a slow and stressful process, especially in emergencies.
 
-Nuestra solución: una plataforma que, en segundos, te muestra veterinarios en tu zona, su disponibilidad en tiempo real, su historial profesional, opiniones de otros usuarios y tarifas claras.
+Our solution: a platform that, in seconds, shows you veterinarians in your area, their real-time availability, their professional history, reviews from other users, and clear rates.
 
-Con VetConnect, garantizamos atención oportuna, transparente y segura para tu mascota, al alcance de tu mano. Porque sabemos que para ti, tu mascota es familia.
+With VetConnect, we guarantee timely, transparent, and safe care for your pet, right at your fingertips. Because we know that for you, your pet is family.
