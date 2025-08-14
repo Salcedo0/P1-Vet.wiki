@@ -3,14 +3,14 @@
 
 Emilton: Week 3
 
-What work did you complete last week?
+**What work did you complete last week?**
 
 Last week, we were correcting errors from week 2 and started programming. There weren't many issues during this process.
 
-Are you facing any problems or issues?
+**Are you facing any problems or issues?**
 
 No, we didn't face any major problems. Everything was handled without any significant issues.
 
-What have you planned for this week?
+**What have you planned for this week?**
 
 This week, we are continuing with the project development and working on fine-tuning some details.
