@@ -8,14 +8,14 @@
 ## Reports
 
 1. **Weekly meetings**
-   1. [Weekly 1: 2024-01-30](Weekly-1)
-   2. [Weekly 2: 2024-02-07](Weekly-2)
-   3. [Weekly 3: 2024-02-12](Weekly-3)
-   4. [Weekly 4: 2024-02-22](Weekly-4)
-   5. [Weekly 5: 2024-02-27](Weekly-5)
-   6. [Weekly 6: 2024-03-05](Weekly-6)
-   7. [Weekly 7: 2024-03-11](Weekly-7)
-   8. [Weekly 8: 2024-03-19](Weekly-8)
+   1. [Weekly 1: 2025-07-18](Weekly-1)
+   2. [Weekly 2: 2025-07-25](Weekly-2)
+   3. [Weekly 3: 2025-08-01](Weekly-3)
+   4. [Weekly 4: 2025-08-08](Weekly-4)
+   5. [Weekly 5: 2024-08-15](Weekly-5)
+   6. [Weekly 6: 2024-09-29](Weekly-6)
+   7. [Weekly 7: 2024-09-05](Weekly-7)
+   8. [Weekly 8: 2024-03-12](Weekly-8)
    9. [Weekly 9: 2024-04-04](Weekly-9)
    10. [Weekly 10: 2024-04-11](Weekly-10)
    11. [Weekly 11: 2024-04-16](Weekly-11)
