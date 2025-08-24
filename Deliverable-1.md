@@ -72,15 +72,17 @@ The system will interact with pet owners and veterinarians via browsers on PCs, 
 
 ---
 
-## 2. References
+## 2. References  
 
-* [[React documentation](https://react.dev/)](https://react.dev/)
-* [[Django documentation](https://www.djangoproject.com/)](https://www.djangoproject.com/)
-* [[Tailwind CSS](https://tailwindcss.com/docs/installation)](https://tailwindcss.com/docs/installation)
-* [[Google Maps API](https://developers.google.com/maps)](https://developers.google.com/maps)
-* [[OpenAI Documentation](https://platform.openai.com/docs)](https://platform.openai.com/docs)
-* ISO/IEC/IEEE 29148:2011 Standard on Requirements Engineering
-* VetConnect Requirements Specification Document v1.0 (2025)
+This document is based on **ISO/IEC/IEEE 29148:2011**, the international standard for software requirements specification.  
+The project references the following technologies and resources:  
+
+- [React documentation](https://react.dev/) – for frontend development.  
+- [Django documentation](https://www.djangoproject.com/) – for backend development.  
+- [Tailwind CSS](https://tailwindcss.com/docs/installation) – for styling.  
+- [Google Maps API](https://developers.google.com/maps) – for vet geolocation.  
+- [OpenAI Documentation](https://platform.openai.com/docs) – for AI integration.  
+- **VetConnect Requirements Specification Document v1.0 (2025).**  
 
 ---
 
